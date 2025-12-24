@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+pyarrow
+nbclient
+jupyter-client
+ipykernel
+pyzmq
+republic-utils

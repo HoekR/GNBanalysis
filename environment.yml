@@ -1,0 +1,23 @@
+name: gensim_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - plotly
+  - pyarrow
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - jupyter_client
+  - pyzmq
+  - pip:
+    - nbclient
+    - republic-utils
+    - plotly
+    - pyarrow

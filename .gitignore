@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+gnb39/
+venv39/
+.venv_bambi/
+.venv_pymc/
+
+# Jupyter
+.ipynb_checkpoints
+*-checkpoint.ipynb
+*.executed.ipynb
+*.bak
+
+# Data (large files)
+data/
+results/
+outputs/
+out/
+*.parquet
+*.csv
+*.json
+*.tgz
+*.xlsx
+*.docx
+*.pdf
+*.png
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
