@@ -1,4 +1,4 @@
-name: gensim_env
+name: gnb_analysis
 channels:
   - conda-forge
 dependencies:
@@ -16,8 +16,13 @@ dependencies:
   - ipykernel
   - jupyter_client
   - pyzmq
+  - gensim
+  - lxml
+  - nltk
+  - beautifulsoup4
+  - openpyxl
+  - scipy
+  - requests
   - pip:
     - nbclient
-    - republic-utils
-    - plotly
-    - pyarrow
+    - -e .

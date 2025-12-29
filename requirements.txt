@@ -9,4 +9,11 @@ nbclient
 jupyter-client
 ipykernel
 pyzmq
-republic-utils
+gensim
+lxml
+nltk
+beautifulsoup4
+openpyxl
+scipy
+requests
+-e .
