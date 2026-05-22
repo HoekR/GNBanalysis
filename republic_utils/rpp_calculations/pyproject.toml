@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "rpp_calculations"
+version = "0.1.0"
+description = "A project for calculating and plotting RPP (Relative Presence Probability)."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+pandas = "^1.3"
+numpy = "^1.21"
+plotly = "^5.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

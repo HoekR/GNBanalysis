@@ -14,20 +14,52 @@ venv39/
 *-checkpoint.ipynb
 *.executed.ipynb
 *.bak
+*.bak[0-9]*
+
+# Notebook backup/draft artefacts
+*.backup-*
+*.corrupt-*
+*.guard-backup-*
+*.partial.ipynb
+*_fallback_*.ipynb
+Untitled-*.ipynb
+Untitled*.ipynb
+notebook_backups/
+
+# One-off patch/fix scripts (not reusable)
+_fix_*.py
+_patch_*.py
+_add_*.py
+_insert_*.py
+_update_*.py
+_create_*.py
 
 # Data (large files)
 data/
 results/
 outputs/
 out/
+output/
+archive_resolutions/
 *.parquet
 *.csv
 *.json
 *.tgz
+*.tar.gz
 *.xlsx
 *.docx
 *.pdf
 *.png
+*.pkl
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# HTML exports (generated)
+*.html
 
 # VS Code
 .vscode/
